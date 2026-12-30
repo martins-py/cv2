@@ -567,6 +567,19 @@ ul li::before {
     letter-spacing: 0.03em;
 }
 
+.fp-link {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--accent-mid);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+}
+
+.fp-link:hover {
+    color: var(--text-head);
+    text-decoration: underline;
+}
+
 .fp-sub {
     font-size: 12.5px;
     color: var(--text-dim);
